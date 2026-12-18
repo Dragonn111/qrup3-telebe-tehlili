@@ -1,0 +1,1 @@
+# qrup3-telebe-tehlili
